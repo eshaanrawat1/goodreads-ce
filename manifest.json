@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Goodreads to Obsidian",
+  "description": "Scrape Goodreads book data and create a templated Obsidian note via Obsidian URI.",
+  "version": "0.1.0",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": [
+    "https://www.goodreads.com/book/*"
+  ],
+  "icons": {
+    "16": "assets/icons/icon-16.png",
+    "32": "assets/icons/icon-32.png",
+    "48": "assets/icons/icon-48.png",
+    "128": "assets/icons/icon-128.png",
+    "256": "assets/icons/icon.png"
+  },
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_title": "Send Goodreads book to Obsidian",
+    "default_icon": {
+      "16": "assets/icons/icon-16.png",
+      "32": "assets/icons/icon-32.png",
+      "48": "assets/icons/icon-48.png",
+      "128": "assets/icons/icon-128.png",
+      "256": "assets/icons/icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.goodreads.com/book/*"],
+      "js": ["src/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

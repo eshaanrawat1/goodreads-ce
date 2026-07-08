@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Goodreads -> Obsidian</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Goodreads -> Obsidian</h1>
+
+      <label>
+        Vault Name or Vault ID
+        <input id="vault" type="text" placeholder="my vault or ef6ca3e3b524d22f" />
+      </label>
+
+      <label>
+        Vault-relative Folder
+        <input id="noteFolder" type="text" placeholder="Books/Goodreads" />
+      </label>
+
+      <label>
+        Markdown Template
+        <textarea id="noteTemplate" rows="12"></textarea>
+      </label>
+
+      <label class="checkbox-row">
+        <input id="overwrite" type="checkbox" />
+        Overwrite existing note
+      </label>
+
+      <label class="checkbox-row">
+        <input id="silent" type="checkbox" />
+        Create silently (do not focus note)
+      </label>
+
+      <div class="actions">
+        <button id="save" type="button">Save Settings</button>
+        <button id="reset" type="button">Reset to Defaults</button>
+        <button id="send" type="button">Send Current Book</button>
+      </div>
+
+      <p id="status" aria-live="polite"></p>
+    </main>
+
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,87 @@
+:root {
+  color-scheme: light;
+  --bg: #fffdf8;
+  --ink: #1d1b16;
+  --muted: #625f56;
+  --line: #dcd5c8;
+  --accent: #096b72;
+  --accent-2: #07484d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 380px;
+  background: radial-gradient(circle at top right, #f7f1e5 0%, var(--bg) 48%);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", "Avenir Next", sans-serif;
+}
+
+main {
+  padding: 14px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+label {
+  display: block;
+  margin: 10px 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  margin-top: 4px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 12px;
+  color: var(--ink);
+  background: #fff;
+}
+
+textarea {
+  min-height: 170px;
+  resize: vertical;
+  font-family: "IBM Plex Mono", "Menlo", monospace;
+}
+
+.checkbox-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: #fff;
+  background: var(--accent);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: var(--accent-2);
+}
+
+#status {
+  font-size: 12px;
+  min-height: 16px;
+}
