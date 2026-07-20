@@ -85,6 +85,11 @@ function pickGenres() {
   return [...new Set(out)];
 }
 
+function extractUidFromUrl(url) {
+  const match = url.match(/\/book\/show\/(\d+)/);
+  return match ? match[1] : "";
+}
+
 function scrapeGoodreadsBookPage() {
   const title = textOf(["h1[data-testid='bookTitle']", "h1#bookTitle"]);
 
@@ -123,6 +128,7 @@ function scrapeGoodreadsBookPage() {
 
   const ratingsCount = parseRatingCount(ratingCountRaw);
   const reviewsCount = parseNumberFromText(reviewsCountRaw);
+  const uid = extractUidFromUrl(window.location.href);
 
   return {
     title,
@@ -138,6 +144,7 @@ function scrapeGoodreadsBookPage() {
     totalPages,
     publicationInfo,
     goodreadsUrl: window.location.href,
+    uid,
     scrapedAt: new Date().toISOString()
   };
 }

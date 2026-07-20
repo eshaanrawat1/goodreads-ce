@@ -4,6 +4,7 @@ export const DEFAULT_SETTINGS = {
   noteTemplate: [
     "---",
     "status: reading",
+    "uid: \"{{uid}}\"",
     "author: \"[[{{author}}]]\"",
     "total_pages: \"{{totalPages}}\"",
     "current_page: ",
