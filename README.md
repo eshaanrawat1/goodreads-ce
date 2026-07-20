@@ -28,6 +28,7 @@ A Chrome extension that scrapes book data from Goodreads to your Obsidian vault 
 Use these placeholders in your template:
 
 - `{{title}}` - Book title
+- `{{uid}}` - Goodreads book ID
 - `{{author}}` - Author name
 - `{{series}}` - Series name (if applicable)
 - `{{ratingValue}}` - Average rating (e.g., "4.5")
