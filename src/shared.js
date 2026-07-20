@@ -4,16 +4,16 @@ export const DEFAULT_SETTINGS = {
   noteTemplate: [
     "---",
     "status: reading",
-    "uid: \"{{uid}}\"",
+    "uid: {{uid}}",
     "author: \"[[{{author}}]]\"",
-    "total_pages: \"{{totalPages}}\"",
-    "current_page: ",
+    "total_pages: {{totalPages}}", 
+    "current_page: 1",
     "start_date: ",
     "completed_date: ",
     "image: \"{{coverImage}}\"",
-    "rating_value: \"{{ratingValue}}\"",
-    "rating_count: \"{{ratingCount}}\"",
-    "review_count: \"{{reviewsCount}}\"",
+    "rating_value: {{ratingValue}}",
+    "rating_count: {{ratingCount}}",
+    "review_count: {{reviewsCount}}",
     "genres: \"{{genres}}\"",
     "---",
     "",
@@ -25,7 +25,7 @@ export const DEFAULT_SETTINGS = {
     ""
   ].join("\n"),
   overwrite: false,
-  silent: true
+  silent: false
 };
 
 export function normalizeFileName(input) {
